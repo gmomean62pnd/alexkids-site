@@ -53,8 +53,8 @@ article li::marker{color:var(--orange)}
 .box{background:var(--leaf);border-radius:20px;padding:22px 24px;margin:1.6em 0}
 .box h3{margin-top:0}
 .check{list-style:none;padding:0}
-.check li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px}
-.check li::before{content:"";width:20px;height:20px;margin-top:6px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231d2b36' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
+.check li{position:relative;padding-inline-start:34px}
+.check li::before{content:"";position:absolute;inset-inline-start:0;top:0;width:20px;height:20px;margin-top:6px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231d2b36' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
 .warn li::before{background:#f3c9a0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231d2b36' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E") center/12px no-repeat}
 .steps{list-style:none;padding:0;counter-reset:s;display:grid;gap:14px}
 .steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
@@ -95,3 +95,4 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:15px
 .copy{max-width:1200px;margin:24px auto 0;border-top:1px solid #2f4252;padding-top:16px;font-size:14px;color:#94a6b4}
 .bar{display:none}
 @media(max-width:600px){.bar{display:flex;position:fixed;inset:auto 12px max(12px,env(safe-area-inset-bottom)) 12px;z-index:20}.bar .btn{flex:1;box-shadow:0 12px 30px -8px rgba(29,43,54,.45)}body{padding-bottom:84px}}
+.refs{font-size:15px;color:var(--mute)}.refs li{direction:ltr;text-align:left}.refs li a{direction:rtl}.refs li{margin-bottom:.6em}
