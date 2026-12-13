@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أليكس كيدز</title>
+<meta name="claude:search" content="Arabic right-to-left website for a pediatric physiotherapy center with branches in Egypt and Libya. Parents read about services, conditions, the treatment journey, the team and branch contacts, then fill a short booking form that opens WhatsApp with a ready message. Real photo hero, logo colours of soft blue, leaf green and orange on white, rounded type. Also: clinic landing page, kids therapy center site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;700;800&family=Readex+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--blue:#6aaade;--green:#a3c54a;--orange:#e0992f;
+--bg:light-dark(#ffffff,#0f1d29);--ink:light-dark(#1d2b36,#eaf2f8);--mute:light-dark(#54636f,#a9bac7);
+--mist:light-dark(#f0f6fb,#142734);--leaf:light-dark(#f3f8e8,#18291a);--card:light-dark(#ffffff,#182c3a);
+--line:light-dark(#dde8f0,#26404f);--link:light-dark(#22679a,#9fcdf0);
+--shadow:0 10px 30px -12px light-dark(rgba(29,43,54,.18),rgba(0,0,0,.6))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth;accent-color:var(--blue);scrollbar-color:var(--blue) var(--mist)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Readex Pro",Tahoma,sans-serif;overflow-x:clip;caret-color:var(--orange)}
+::selection{background:var(--green);color:#1d2b36}
+h1,h2,h3{font-family:"Baloo Bhaijaan 2","Readex Pro",sans-serif;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,58px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800}
+h3{font-size:21px;font-weight:700}
+p{margin:0;max-width:62ch}
+a{color:var(--link);text-underline-offset:3px}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.in{max-width:1200px;margin-inline:auto}
+.head{display:grid;gap:12px;margin-bottom:clamp(24px,3vw,40px)}
+.head p{color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:10px 26px;border-radius:999px;border:0;font:600 17px "Readex Pro",sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s,background .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.p{background:var(--orange);color:#1d2b36;box-shadow:0 8px 20px -10px rgba(224,153,47,.9)}
+.btn.p:hover{background:#eaa944;transform:translateY(-1px)}
+.btn.s{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 2px var(--blue)}
+.btn.s:hover{background:var(--mist)}
+.btn:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap;max-width:none}
+.logo{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
+.logo b{display:grid;font:800 23px/1.05 "Baloo Bhaijaan 2",sans-serif}
+.logo small{font:600 13px "Readex Pro",sans-serif;color:var(--orange);direction:ltr;text-align:end}
+.mk{position:relative;width:50px;height:48px;overflow:hidden;border-radius:14px;background:#fff;flex:none;box-shadow:inset 0 0 0 1px var(--line)}
+.mk img{position:absolute;width:80px;max-width:none;left:-13px;top:-6px}
+nav{display:flex;gap:2px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:10px 12px;border-radius:12px;color:var(--ink);text-decoration:none;font-weight:500;font-size:16px}
+nav a:hover{background:var(--mist);color:var(--link)}
+@media(max-width:980px){nav{order:3;width:100%;margin:0 -4px}header .btn{margin-inline-start:auto}}
+@media(max-width:600px){header .btn{display:none}}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--mist),var(--bg) 85%)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{margin-bottom:18px}
+.hero .lead{font-size:19px;color:var(--mute);margin-bottom:28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.where{display:flex;flex-wrap:wrap;gap:8px 18px;margin:28px 0 0;padding:0;list-style:none;font-size:15px;color:var(--mute)}
+.where li{display:flex;align-items:center;gap:8px}
+.where li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c,var(--blue))}
+.photo{position:relative;padding:0 0 22px 22px}
+.photo::before{content:"";position:absolute;width:38%;aspect-ratio:1;border-radius:50%;background:var(--green);left:-4%;bottom:-2%;z-index:0}
+.photo::after{content:"";position:absolute;width:22%;aspect-ratio:1;border-radius:50%;background:var(--blue);right:-3%;top:-7%;z-index:0}
+.photo img{position:relative;z-index:1;width:100%;height:auto;aspect-ratio:4/3.2;object-fit:cover;border-radius:28px 28px 28px 120px;box-shadow:var(--shadow)}
+.photo figcaption{position:absolute;z-index:2;right:16px;bottom:38px;background:var(--card);color:var(--ink);border-radius:16px;padding:10px 16px;font-weight:600;font-size:15px;box-shadow:var(--shadow);display:flex;align-items:center;gap:10px}
+.photo figcaption i{width:12px;height:12px;border-radius:50%;background:var(--orange)}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.photo{order:-1;max-width:620px}}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,64px);list-style:none;margin:0;padding:0}
+.svc li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:start;padding:24px 0;border-top:1px solid var(--line)}
+.svc li:nth-last-child(-n+2){border-bottom:1px solid var(--line)}
+.svc .ic{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 18%,var(--bg))}
+.svc .ic svg{width:30px;height:30px;fill:color-mix(in srgb,var(--c) 70%,var(--ink))}
+.svc h3{margin-bottom:6px}
+.svc p{color:var(--mute)}
+@media(max-width:760px){.svc{grid-template-columns:minmax(0,1fr)}.svc li:nth-last-child(2){border-bottom:0}}
+
+/* conditions */
+.who{background:var(--blue);color:#13212c}
+.who .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.who p{color:#1f3646;margin-top:14px}
+.who ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.who li{background:#fff;color:#1d2b36;border-radius:999px;padding:12px 22px;font-weight:600;font-size:17px;box-shadow:0 6px 16px -10px rgba(19,33,44,.5)}
+@media(max-width:860px){.who .in{grid-template-columns:minmax(0,1fr)}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:24px;list-style:none;margin:0;padding:0;position:relative}
+.steps::before{content:"";position:absolute;top:27px;right:28px;left:28px;height:3px;background:var(--line)}
+.steps li{position:relative}
+.steps b{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--c);color:#1d2b36;font:800 24px "Baloo Bhaijaan 2",sans-serif;margin-bottom:16px;box-shadow:0 0 0 6px var(--bg)}
+.steps h3{margin-bottom:6px}
+.steps p{color:var(--mute)}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr);gap:22px}.steps::before{top:28px;bottom:28px;right:27px;left:auto;width:3px;height:auto;background:var(--line)}.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 18px}.steps b{grid-row:span 2;margin:0}}
+
+/* expats */
+.exp{background:var(--leaf)}
+.exp .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.exp .head{margin:0}
+.exp .steps{--n:1;gap:22px}
+.exp .steps b{box-shadow:0 0 0 6px var(--leaf)}
+.exp .steps::before{top:28px;bottom:28px;right:27px;left:auto;width:3px;height:auto;background:color-mix(in srgb,var(--green) 55%,transparent)}
+.exp .steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 18px}
+.exp .steps b{grid-row:span 2;margin:0}
+.flag{display:inline-flex;align-items:center;gap:10px;margin-top:20px;background:var(--card);border-radius:16px;padding:12px 18px;font-weight:600;box-shadow:var(--shadow)}
+@media(max-width:860px){.exp .in{grid-template-columns:minmax(0,1fr)}}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:24px}
+.doc{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px 22px;align-items:start;background:var(--mist);border-radius:24px;padding:clamp(20px,3vw,32px)}
+.doc .top{display:grid;gap:4px;align-self:center}
+.doc .yrs{color:var(--mute);font-size:15px}
+.doc .bio{grid-column:1/-1;max-width:none}
+.key{grid-column:1/-1;display:flex;gap:12px;align-items:center;background:var(--card);border-radius:16px;padding:14px 16px;font-weight:600;box-shadow:var(--shadow)}
+.key svg{width:28px;height:28px;flex:none;fill:none;stroke:var(--orange);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.doc ul{grid-column:1/-1;list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.doc li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;font-size:16px}
+.doc li svg{width:22px;height:22px;margin-top:3px;fill:none;stroke:var(--c);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.doc .ws{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
+.doc .ws span{background:var(--card);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--mute)}
+.doc h4{grid-column:1/-1;margin:4px 0 -6px;font:600 15px "Readex Pro",sans-serif;color:var(--mute)}
+@media(max-width:480px){.doc{grid-template-columns:72px minmax(0,1fr)}.doc .av{width:72px;height:72px}}
+.av{width:96px;height:96px;border-radius:50%;background:color-mix(in srgb,var(--blue) 25%,var(--bg));display:grid;place-items:center;background-repeat:no-repeat;box-shadow:0 0 0 4px var(--bg),0 0 0 7px var(--c,var(--blue))}
+.av svg{width:48px;height:48px;fill:var(--blue)}
+.doc h3{margin-bottom:2px}
+.doc .role{color:light-dark(#9a5a0c,#f0b35a);font-weight:600}
+.todo{color:var(--mute);font-size:15px;font-style:normal;display:inline-flex;align-items:center;gap:6px}
+.todo::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--orange)}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-rows:auto auto;gap:18px}
+.gal figure{margin:0;position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:var(--mist)}
+.gal figure:first-child{grid-row:span 2}
+.gal img{width:100%;height:100%;min-height:240px;object-fit:cover}
+.gal figure:first-child img{min-height:500px}
+.gal figcaption{position:absolute;inset:auto 0 0;padding:40px 20px 16px;color:#fff;font-weight:600;background:linear-gradient(transparent,rgba(16,28,38,.82))}
+@media(max-width:760px){.gal{grid-template-columns:minmax(0,1fr)}.gal figure:first-child{grid-row:auto}.gal figure:first-child img{min-height:300px}}
+
+/* branches */
+.br{background:var(--mist)}
+.brs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.b{background:var(--card);border-radius:20px;padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:14px;border-top:0}
+.b .cn{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--mute)}
+.b .cn::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
+.b ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;color:var(--mute);font-size:16px}
+.b li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;align-items:start}
+.b li svg{width:20px;height:20px;margin-top:4px;fill:none;stroke:var(--link);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.b .tel{direction:ltr;text-align:right;color:var(--ink);font-weight:600}
+.b .acts{display:grid;gap:10px;margin-top:auto}
+.b .btn{min-height:46px;padding:8px 18px;font-size:15px;flex:1}
+
+/* booking */
+.book .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+.book .head{margin:0}
+.pledge{display:flex;gap:12px;align-items:flex-start;margin-top:22px;padding:16px 18px;background:var(--leaf);border-radius:16px;color:var(--ink);font-size:15px}
+.pledge svg{width:22px;height:22px;flex:none;fill:none;stroke:#5c7d1a;stroke-width:2;margin-top:2px}
+@media(max-width:860px){.book .in{grid-template-columns:minmax(0,1fr)}}
+form{background:var(--card);border-radius:24px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;box-shadow:0 24px 60px -24px light-dark(rgba(29,43,54,.28),rgba(0,0,0,.7));border:1px solid var(--line)}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
+label{display:grid;gap:8px;font-weight:600;font-size:15px}
+
+.full{grid-column:1/-1}
+input,select,textarea{font:16px "Readex Pro",sans-serif;padding:12px 16px;min-height:52px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%;transition:border-color .2s,box-shadow .2s}
+input:hover,select:hover,textarea:hover{border-color:var(--blue)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px color-mix(in srgb,var(--blue) 25%,transparent)}
+input[aria-invalid=true]{border-color:#c0392b}
+.err{color:#b3261e;font-size:14px;font-weight:500;min-height:0}
+textarea{min-height:96px;resize:vertical}
+::placeholder{color:var(--mute);opacity:.8}
+#out{grid-column:1/-1;display:none;background:var(--leaf);border-radius:16px;padding:18px}
+#out h3{font-size:18px;margin-bottom:8px}
+#out pre{white-space:pre-wrap;font:15px/1.8 "Readex Pro",sans-serif;margin:0 0 14px;color:var(--ink)}
+.note{font-size:14px;color:var(--mute)}
+
+/* footer */
+footer{background:#1d2b36;color:#c9d6e0}
+footer .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px}
+footer .brand{display:grid;gap:10px;align-content:start}
+.flogo{background:#fff;border-radius:20px;padding:10px;width:120px}
+footer h3{color:#fff;font-size:18px;margin-bottom:12px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px 24px}
+footer li b{display:block;color:#fff;font-weight:500}
+footer li a{color:#9fcdf0;direction:ltr;display:inline-block}
+.copy{grid-column:1/-1;border-top:1px solid #2f4252;padding-top:18px;font-size:14px;color:#94a6b4}
+@media(max-width:760px){footer .in{grid-template-columns:minmax(0,1fr)}}
+
+/* mobile booking bar */
+.bar{display:none}
+@media(max-width:600px){
+ .bar{display:flex;position:fixed;inset:auto 12px max(12px,env(safe-area-inset-bottom)) 12px;z-index:20}
+ .bar .btn{flex:1;box-shadow:0 12px 30px -8px rgba(29,43,54,.45)}
+ body{padding-bottom:84px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header><div class="in">
+  <a class="logo" href="#top" aria-label="أليكس كيدز، الصفحة الرئيسية">
+    <span class="mk"><img src="img/logo.png" alt=""></span>
+    <b>أليكس كيدز<small>Alex Kids</small></b>
+  </a>
+  <nav aria-label="أقسام الموقع">
+    <a href="#who">الحالات</a><a href="#journey">رحلة العلاج</a><a href="#services">الخطة العلاجية</a><a href="#expats">المغتربين</a><a href="#team">فريقنا</a><a href="#life">من جوّه المركز</a><a href="#branches">الفروع</a>
+  </nav>
+  <a class="btn p" href="#book">احجز تقييم</a>
+</div></header>
+
+<main id="top">
+<section class="band hero"><div class="in">
+  <div>
+    <h1>كل خطوة جديدة لطفلك تستاهل فريق يفرح بيها معاك</h1>
+    <p class="lead">مركز أليكس كيدز للعلاج الطبيعي وتنمية مهارات الأطفال. بنبدأ بتقييم شامل لحالة طفلك، وبعدين بنعمله خطة علاجية متكاملة بتجمع كل المدارس العلاجية اللي تفيده، وتتابعيها معانا جلسة بجلسة.</p>
+    <div class="cta">
+      <a class="btn p" href="#book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>احجزي تقييم لطفلك</a>
+      <a class="btn s" href="#branches">أقرب فرع ليكي</a>
+    </div>
+    <ul class="where">
+      <li style="--c:var(--blue)">الإسكندرية: لوران وإسكندر إبراهيم</li>
+      <li style="--c:var(--green)">الجيزة: شارع الملك فيصل</li>
+      <li style="--c:var(--orange)">ليبيا: طرابلس</li>
+    </ul>
+  </div>
+  <figure class="photo" style="margin:0">
+    <img src="img/party.webp" alt="فريق أليكس كيدز بيحتفل مع الأطفال بعيد ميلاد في المركز" width="1280" height="960" fetchpriority="high">
+    <figcaption><i></i>من احتفالاتنا مع أطفالنا</figcaption>
+  </figure>
+</div></section>
+
+<section class="band who" id="who"><div class="in">
+  <div>
+    <h2>حالات بنتعامل معاها</h2>
+    <p>أياً كانت حالة طفلك، أول خطوة هي التقييم عشان نعرف احتياجه بالظبط، ومنه بنبني خطته العلاجية.</p>
+  </div>
+  <ul id="cases"></ul>
+</div></section>
+
+<section class="band" id="journey"><div class="in">
+  <div class="head"><h2>رحلة طفلك معانا</h2></div>
+  <ol class="steps" id="steps"></ol>
+</div></section>
+
+<section class="band" id="services"><div class="in">
+  <div class="head">
+    <h2>خطة علاجية متكاملة، مش خدمة واحدة</h2>
+    <p>طفلك مش محتاج تختاري له خدمة لوحده. بعد التقييم بنحطّ له خطة واحدة بتجمع اللي يفيده من المدارس العلاجية دي، وبيتابعه نفس الفريق لحد ما يحقق أهدافه.</p>
+  </div>
+  <ul class="svc" id="svc"></ul>
+</div></section>
+
+<section class="band exp" id="expats"><div class="in">
+  <div class="head">
+    <h2>جايين من برّه مصر عشان علاج طفلكم؟</h2>
+    <p>بنستقبل الأسر اللي جاية من بلاد تانية، وبنرتّب لطفلكم برنامج علاج مكثف يناسب مدة إقامتكم في مصر.</p>
+    <span class="flag"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5c7d1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>ولأهلنا في ليبيا: فرع طرابلس تكمّلوا فيه المتابعة</span>
+  </div>
+  <ol class="steps" id="expSteps"></ol>
+</div></section>
+
+<section class="band" id="team"><div class="in">
+  <div class="head"><h2>فريقنا</h2></div>
+  <div class="team" id="tm"></div>
+</div></section>
+
+<section class="band" id="life" style="padding-top:0"><div class="in">
+  <div class="head">
+    <h2>من جوّه المركز</h2>
+    <p>فريقنا بيحضر ورش تدريب باستمرار، وبنفرح مع أطفالنا بكل مناسبة.</p>
+  </div>
+  <div class="gal">
+    <figure><img src="img/training.webp" alt="ورشة تدريب عملي للدكاترة في المركز" loading="lazy" style="object-position:center 60%"><figcaption>ورش تدريب الدكاترة</figcaption></figure>
+    <figure><img src="img/party.webp" alt="الفريق بيحتفل مع الأطفال بعيد ميلاد" loading="lazy"><figcaption>احتفالنا مع أطفالنا</figcaption></figure>
+    <figure><img src="img/certificate.webp" alt="د. أحمد هاشم مع شهادة تدريب" loading="lazy" style="object-position:center 28%"><figcaption>د. أحمد هاشم مع شهادة تدريب</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band br" id="branches"><div class="in">
+  <div class="head">
+    <h2>فروعنا</h2>
+    <p>اختاري أقرب فرع ليكي وكلّمينا على واتساب مباشرة.</p>
+  </div>
+  <div class="brs" id="brs"></div>
+</div></section>
+
+<section class="band book" id="book"><div class="in">
+  <div class="head">
+    <h2>احجزي تقييم لطفلك</h2>
+    <p>املي البيانات دي وهنجهزلك رسالة واتساب للفرع اللي تختاريه، وفريق الاستقبال هيرد عليكي بالمواعيد المتاحة.</p>
+    <div class="pledge"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span>بنستخدم البيانات دي للتواصل معاكي بخصوص الحجز بس، ومش بنشاركها مع أي حد.</span></div>
+  </div>
+  <form id="f" novalidate>
+    <label>اسم ولي الأمر<input id="pname" required autocomplete="name" aria-describedby="e-pname"><small class="err" id="e-pname"></small></label>
+    <label>رقم الموبايل<input id="phone" type="tel" inputmode="tel" required autocomplete="tel" dir="ltr" placeholder="01xxxxxxxxx" aria-describedby="e-phone"><small class="err" id="e-phone"></small></label>
+    <label>سن الطفل<select id="age"><option>أقل من سنة</option><option>من سنة لـ 3 سنين</option><option>من 3 لـ 6 سنين</option><option>أكبر من 6 سنين</option></select></label>
+    <label>الفرع<select id="branch"></select></label>
+    <label class="full">حالة الطفل<select id="cond"></select></label>
+    <label class="full">ملاحظات (اختياري)<textarea id="msg" placeholder="مثلاً: التشخيص بالتفصيل، أو بيقعد لوحده بس لسه مش بيقف"></textarea></label>
+    <button class="btn p full" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>جهّزي رسالة الحجز</button>
+    <div id="out" aria-live="polite">
+      <h3>رسالتك جاهزة</h3>
+      <pre id="txt"></pre>
+      <div class="cta"><a class="btn p" id="wa" target="_blank" rel="noopener">افتحي واتساب وابعتيها</a><button class="btn s" type="button" id="cp">انسخي الرسالة</button></div>
+      <p class="note" id="waNote"></p>
+    </div>
+  </form>
+</div></section>
+</main>
+
+<footer class="band"><div class="in">
+  <div class="brand">
+    <img class="flogo" src="img/logo.png" alt="شعار أليكس كيدز">
+    <p>مركز علاج طبيعي وتنمية مهارات الأطفال، من 9 صباحاً لـ 9 مساءً.</p>
+  </div>
+  <div>
+    <h3>فروعنا وأرقام التواصل</h3>
+    <ul id="fb"></ul>
+  </div>
+  <p class="copy">© أليكس كيدز</p>
+</div></footer>
+
+<div class="bar"><a class="btn p" href="#book">احجزي تقييم على واتساب</a></div>
+
+<script>
+{
+/* ======== بيانات المركز: عدّل هنا ======== */
+const BLUE='var(--blue)',GREEN='var(--green)',ORANGE='var(--orange)';
+const BRANCHES=[
+  {id:'laurent',name:'فرع لوران',city:'الإسكندرية',country:'مصر',addr:'لوران، الإسكندرية',wa:'+201205779777',hours:'من 9 صباحاً لـ 9 مساءً',map:'https://www.google.com/maps/search/?api=1&query=Laurent+Alexandria+Egypt',c:BLUE},
+  {id:'iskandar',name:'فرع إسكندر إبراهيم',city:'الإسكندرية',country:'مصر',addr:'إسكندر إبراهيم، الإسكندرية',wa:'+201214326243',hours:'من 9 صباحاً لـ 9 مساءً',map:'https://www.google.com/maps/search/?api=1&query=Iskandar+Ibrahim+Alexandria+Egypt',c:BLUE},
+  {id:'faisal',name:'فرع فيصل',city:'الجيزة',country:'مصر',addr:'شارع الملك فيصل، الجيزة',wa:'+201024580640',hours:'من 9 صباحاً لـ 9 مساءً',map:'https://www.google.com/maps/search/?api=1&query=29.998,31.17',c:GREEN},
+  {id:'tripoli',name:'فرع طرابلس',city:'طرابلس',country:'ليبيا',addr:'جرابة بن عاشور، طرابلس',wa:'+218913194419',hours:'من 9 صباحاً لـ 9 مساءً',map:'https://www.google.com/maps/search/?api=1&query=Ben+Ashour+Tripoli+Libya',c:ORANGE}
+];
+const SERVICES=[
+  {t:'علاج طبيعي مكثف',d:'برنامج جلسات مكثف لتقوية العضلات وتحسين التوازن والجلوس والوقوف والمشي، حسب مرحلة طفلك.',c:BLUE,i:'M12 2.5a3 3 0 1 1 0 6 3 3 0 0 1 0-6zM5 10h14l-1.5 2.5H14V21h-2.5v-5h-1v5H8v-8.5H6.5z'},
+  {t:'البدلة العلاجية',d:'تمارين بالبدلة العلاجية بتساعد الطفل يثبّت جسمه ويتحكم في حركته بشكل أفضل.',c:ORANGE,i:'M8.5 3h7l4 4.5-3 2.2V21h-9V9.7l-3-2.2zM10 3a2 2 0 0 0 4 0z'},
+  {t:'علاج وظيفي',d:'بنشتغل على مهارات الإيد والاعتماد على النفس زي الأكل واللبس والمسك والكتابة.',c:GREEN,i:'M8 11V5.5a1.5 1.5 0 0 1 3 0V10V3.5a1.5 1.5 0 0 1 3 0V10V5a1.5 1.5 0 0 1 3 0v5.5V8a1.5 1.5 0 0 1 3 0v6a8 8 0 0 1-16 0v-1.5a1.6 1.6 0 0 1 3-.8z'},
+  {t:'تخاطب وتنمية مهارات',d:'جلسات لتنمية النطق واللغة والفهم والتواصل، ومعاها تنمية مهارات الطفل بخطة مناسبة لسنه.',c:BLUE,i:'M4 4h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 4V5a1 1 0 0 1 1-1zm4 4v2h8V8zm0 4v2h5v-2z'},
+  {t:'الرعاية النهارية',d:'طفلك يقضي يومه معانا في بيئة آمنة، بين الجلسات والأنشطة والمتابعة من الفريق.',c:ORANGE,i:'M12 3l9 7.2h-2.6V20h-4.6v-6h-3.6v6H5.6v-9.8H3z'},
+  {t:'علاج مائي',d:'تمارين داخل المية بتخفف الحمل على المفاصل وبتخلّي الحركة أسهل وأمتع للطفل.',c:GREEN,i:'M12 2.5s6.5 7.2 6.5 11.5a6.5 6.5 0 0 1-13 0C5.5 9.7 12 2.5 12 2.5z'}
+];
+const TEAM=[
+  {n:'د. علي جودة',r:'صاحب المركز',y:'أكثر من 7 سنين خبرة في تأهيل الأطفال',c:ORANGE,
+   d:'بدأ د. علي جودة رحلته في تأهيل الأطفال من أكتر من 7 سنين، واشتغل أخصائي علاج طبيعي في وزارة الصحة المصرية. من بدري آمن إن الرعاية المتخصصة بتفرق في حياة الطفل وأهله، فكمّل دراسته لحد الدكتوراه الإكلينيكية في أمراض الأطفال، وحصل على اعتماد دولي في التكامل الحسي عشان يقدر يتعامل مع الأطفال اللي عندهم احتياجات حسية معقدة.',
+   key:'دكتوراه إكلينيكية في أمراض الأطفال من جامعة القاهرة',
+   list:['عمل أخصائي علاج طبيعي في وزارة الصحة المصرية','اعتماد دولي في التكامل الحسي من مؤسسة Ayres الأمريكية'],
+   ws:['التحليل الحركي ومشاكل الحركة','الجبس التتابعي (Serial Casting)','الأشرطة اللاصقة (Kinesio Tape)','تصميم الأجهزة التعويضية (Orthoses)']},
+  {n:'د. أحمد هاشم',r:'أخصائي علاج طبيعي أطفال',y:'خريج جامعة فاروس، 6 سنين خبرة عملية',
+   d:'من ساعة ما اتخرج من جامعة فاروس، كان هدف د. أحمد هاشم إنه يعمل فرق حقيقي في حياة الأطفال. على مدار 6 سنين خبرة عملية اتدرب على طرق حديثة في العلاج الطبيعي للأطفال، من طريقة DMI للعلاج المائي والبدلة العلاجية، ومهتم بتحليل الحركة والمشي عشان يبني لكل طفل خطة تناسبه.',img:'img/certificate.webp',pos:'58% 24%',c:BLUE,
+   key:'الدبلومة الشاملة في علاج الشلل الدماغي للأطفال من منظمة AIMS',
+   list:['مرخّص دولياً في علاج الأطفال بطريقة DMI','شهادة العلاج المائي من منظمة IATF السويسرية','مرخّص في استخدام البدلة العلاجية (البدلة الفضائية)'],
+   ws:['تحليل الحركة والمشي','الأشرطة اللاصقة (Kinesiotaping)','الجبس التتابعي (Serial Casting)']}
+];
+const CASES=['الشلل الدماغي','الأمراض الجينية (زي متلازمة داون)','نقص الأكسجين عند الولادة','الأمراض والتأخر الحركي','الأمراض المناعية','تأخر الكلام والتخاطب','تنمية المهارات'];
+const CONDS=['الشلل الدماغي','مرض جيني (زي متلازمة داون)','نقص الأكسجين عند الولادة','مرض أو تأخر حركي','مرض مناعي','تأخر في الكلام أو المهارات','مش متأكدة / لسه مفيش تشخيص'];
+const STEPS=[
+  ['احجزي التقييم','ابعتيلنا على واتساب وحددي الفرع والميعاد المناسب.'],
+  ['تقييم شامل','الفريق بيقيّم حركة طفلك ومهاراته وكلامه بالتفصيل.'],
+  ['خطة علاجية متكاملة','بنجمع لطفلك المدارس العلاجية اللي تفيده في خطة واحدة بأهداف واضحة.'],
+  ['جلسات ومتابعة','بتتابعي تقدّم طفلك خطوة بخطوة مع نفس الفريق.']
+];
+const EXP=[
+  ['تواصل قبل السفر','ابعتولنا على واتساب تقارير طفلكم ومدة إقامتكم المتوقعة.'],
+  ['خطة مكثفة','بنحدد عدد الجلسات اليومي ونوعها عشان تستفيدوا من كل يوم.'],
+  ['متابعة بعد الرجوع','بنديكم توصيات وتمارين تكملوا بيها في البيت.']
+];
+/* ========================================== */
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const todo=t=>`<em class="todo">${t}</em>`;
+const trio=[BLUE,GREEN,ORANGE];
+const ico={pin:'<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',phone:'<path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/>'};
+const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${ico[k]}</svg>`;
+
+$('#svc').innerHTML=SERVICES.map(s=>`<li><span class="ic" style="--c:${s.c}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${s.i}"/></svg></span><div><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></div></li>`).join('');
+$('#cases').innerHTML=CASES.map(c=>`<li>${esc(c)}</li>`).join('');
+const steps=(arr)=>arr.map((s,i)=>`<li><b style="--c:${trio[i%3]}">${i+1}</b><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></li>`).join('');
+$('#steps').innerHTML=steps(STEPS);$('#steps').style.setProperty('--n',STEPS.length);
+$('#expSteps').innerHTML=steps(EXP);
+const chk='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.5L16 9.5"/></svg>';
+const cap='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/><path d="M22 9v6"/></svg>';
+$('#tm').innerHTML=TEAM.map(t=>`<article class="doc" style="--c:${t.c}">${t.img?`<span class="av" role="img" aria-label="${esc(t.n)}" style="background-image:url('${t.img}');background-position:${t.pos};background-size:320%"></span>`:`<span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-8 8-8s8 3 8 8z"/></svg></span>`}<div class="top"><h3>${esc(t.n)}</h3><p class="role">${esc(t.r)}</p><p class="yrs">${esc(t.y)}</p></div>${t.d?`<p class="bio">${esc(t.d)}</p>`:''}${t.key?`<p class="key">${cap}${esc(t.key)}</p>`:''}<ul>${(t.list||[]).map(x=>`<li>${chk}<span>${esc(x)}</span></li>`).join('')}</ul>${t.ws?.length?`<h4>ورش عمل متخصصة</h4><div class="ws">${t.ws.map(w=>`<span>${esc(w)}</span>`).join('')}</div>`:''}</article>`).join('');
+$('#brs').innerHTML=BRANCHES.map(b=>`<article class="b" style="--c:${b.c}"><span class="cn">${esc(b.country)} · ${esc(b.city)}</span><h3>${esc(b.name)}</h3>
+<ul><li>${svg('pin')}<span>${b.addr?esc(b.addr):todo('العنوان هيتضاف')}</span></li><li>${svg('clock')}<span>${b.hours?esc(b.hours):todo('المواعيد هتتضاف')}</span></li><li>${svg('phone')}<span class="tel">${b.wa?esc(b.wa):todo('الرقم هيتضاف')}</span></li></ul>
+<div class="acts"><a class="btn p" href="#book" data-b="${b.id}">احجزي تقييم هنا</a><a class="btn s" href="${esc(b.map)}" target="_blank" rel="noopener">الخريطة</a></div></article>`).join('');
+$('#fb').innerHTML=BRANCHES.map(b=>`<li><b>${esc(b.addr)}، ${esc(b.country)}</b><a href="https://wa.me/${b.wa.replace(/\D/g,'')}" target="_blank" rel="noopener">${esc(b.wa)}</a></li>`).join('');
+$('#branch').innerHTML=BRANCHES.map(b=>`<option value="${b.id}">${esc(b.name)} – ${esc(b.city)}</option>`).join('');
+$('#cond').innerHTML=CONDS.map(c=>`<option>${esc(c)}</option>`).join('');
+document.querySelectorAll('[data-b]').forEach(a=>a.addEventListener('click',()=>{$('#branch').value=a.dataset.b}));
+
+const fail=(el,msg)=>{el.setAttribute('aria-invalid',msg?'true':'false');$('#e-'+el.id).textContent=msg};
+$('#f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=$('#pname'),p=$('#phone');
+  const pv=p.value.replace(/[^\d+]/g,'');
+  fail(n,n.value.trim()?'':'اكتبي اسم ولي الأمر');
+  fail(p,!pv?'اكتبي رقم الموبايل':pv.replace(/\D/g,'').length<8?'الرقم ده ناقص، راجعيه':'');
+  const bad=[n,p].find(el=>el.getAttribute('aria-invalid')==='true');
+  if(bad){bad.focus();return}
+  const b=BRANCHES.find(x=>x.id===$('#branch').value);
+  const t=`السلام عليكم، عايزة أحجز تقييم لطفلي في ${b.name} (${b.city} – ${b.country})
+اسم ولي الأمر: ${n.value.trim()}
+الموبايل: ${p.value.trim()}
+سن الطفل: ${$('#age').value}
+حالة الطفل: ${$('#cond').value}`+($('#msg').value.trim()?`\nملاحظات: ${$('#msg').value.trim()}`:'');
+  $('#txt').textContent=t;
+  const wa=$('#wa'),num=(b.wa||'').replace(/\D/g,'');
+  if(num){wa.href='https://wa.me/'+num+'?text='+encodeURIComponent(t);wa.style.display='';$('#waNote').textContent='هيفتح واتساب على رقم '+b.name+'.'}
+  else{wa.style.display='none';$('#waNote').textContent='رقم واتساب الفرع لسه هيتضاف. انسخي الرسالة وابعتيها لحد ما يتحط.'}
+  $('#out').style.display='block';
+  $('#out').scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+});
+['pname','phone'].forEach(id=>$('#'+id).addEventListener('input',e=>{if(e.target.getAttribute('aria-invalid')==='true')fail(e.target,'')}));
+$('#cp').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText($('#txt').textContent);$('#cp').textContent='اتنسخت'}catch{$('#cp').textContent='حدّدي النص وانسخيه'}
+});
+}
+</script>
+</body>
+</html>
